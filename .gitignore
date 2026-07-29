@@ -1,0 +1,14 @@
+bin/
+obj/
+
+# workbench run state and generated reports — this repo ships the BEFORE state
+# only; everything below is produced by running the playbook.
+.cw/
+.cognidev/
+MIGRATION-PLAN.md
+MIGRATION-REPORT.md
+COVERAGE.md
+GIT-FINALIZE-REPORT.md
+
+*.user
+.DS_Store
